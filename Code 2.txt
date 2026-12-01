@@ -1,0 +1,30 @@
+\documentclass{article}
+\usepackage[margin=1in]{geometry}
+\title{\huge Practical no. 2}
+\author{Sasmeet Vishwakarma}
+\date{September 2026}
+\begin{document}
+\maketitle
+\section{Introduction}
+\textbf{Music} is the intentional organization of sounds, vibrations, and silent moments to create an artistic expression of ideas and emotions.
+\subsection{What is Music?}
+\begin{itemize}
+    \item \textbf{Core elements}: Built on \emph{melody} (the main tune), \emph{harmony} (complementary notes), and \emph{rhythm} (repeated patterns of sound and beats).
+    \item \textbf{Definition}: Definitions defined broadly by experts like those discussed in the Music Definition Guide as any sound organized with the intent to be heard.
+\end{itemize}
+\subsection{Major Genres and History}
+\begin{itemize}
+    \item \textbf{Classical}: Emphasizes formal structure and technical skill, featuring masters like \textit{Bach, Beethoven, and Mozart}.
+    \item \textbf{Popular and Rock}: Commercial styles intended for broad audiences, spanning rock, pop, and hip-hop.
+    \item \textbf{Roots}: Early human history includes bone flutes dating back roughly 40,000 years, making it a universal cultural trait.
+\end{itemize}
+\section{Conclusion}
+Thus we have successfully created a simple document using latex for basic typography: FONTS,SPACING and  LAYOUTS. 
+
+Name: Sasmeet Vishwakarma
+
+PRN: 26070521351
+
+
+
+\end{document}

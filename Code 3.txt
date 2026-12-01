@@ -1,0 +1,72 @@
+\documentclass{article}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{caption}
+
+\title{Practical No.3 }
+\author{Sasmeet vishwakarma}
+\date{\today}
+
+\begin{document}
+
+\maketitle
+
+\section{Introduction}
+{\textbf{\large Red Bull}} Racing Limited, currently competing as Oracle Red Bull Racing and also known simply as Red Bull or RBR, is a Formula One racing team, competing under an Austrian racing licence and based in England. It is one of two Formula One teams owned by conglomerate Red Bull GmbH, the other being Racing Bulls. The Red Bull Racing team was managed by Christian Horner from its formation in 2005 until 2025, when he departed the team and was replaced by Laurent Mekies..
+
+\section{Origin}
+The current Red Bull team trace its origins back to the Stewart Grand Prix outfit that made its debut in 1997. Jackie Stewart sold his team to the Ford Motor Company late in 1999, who rebranded the team Jaguar Racing. It had little success over the next five years.\\
+Jaguar Racing was put up for sale in September 2004 when Ford decided it could "no longer make a compelling business case for any of its brands to compete in Formula One." Red Bull, an energy drinks company, agreed its purchase of Jaguar Racing on the final day of the sale, 15 November 2004. BBC Sport reported that Ford asked bidders for a symbolic US 1 dolar in return for a commitment to invest US 400 million dollars in the team over three Grand Prix seasons. The team continued to have access to the Cosworth engine developed for their 2005 chassis, and the operation continued under the new title. Christian Horner was installed as the new team boss and lined up David Coulthard and Christian Klien to drive for the team. The team operated under a British racing license from 2005 to 2006.
+
+\section{Red bull Liverys}
+Figure~\ref{fig:RB 1} Red bull 1st livery and Figure~\ref{fig:RB 2026} Red bull latest livery.
+
+\begin{figure}[h]
+    \centering
+    \includegraphics[width=0.6\textwidth]{Red bull 1.jpg}
+    \caption{RB 1}
+    \label{fig:RB 1}
+\end{figure}
+\begin{figure}[h]
+    \centering
+    \includegraphics[width=0.6\textwidth]{images.jpg}
+    \caption{RB 2026}
+    \label{fig:RB 2026}
+\end{figure}
+
+\section{Drivers}
+Table~\ref{tab:example} Shows most deiver who were or are in red bull..
+
+\begin{table}[t]
+    \centering
+    \caption{Drivers Data Table}
+    \label{tab:example}
+    \begin{tabular}{lcc}
+        \toprule
+        Name & No. & World champions \\
+        \midrule
+          David Coulthard & 14/4 & 0 \\
+          Christian Klein     & 15/2 & 0 \\
+          Vitantonio Liuzzi & 15 &  0 \\
+          Robert Doonbors & 15 &  0 \\
+          Mark Webber & 2/6 & 0 \\
+          Sebastain Vettel & 5/1 & 4 \\
+          Daniel Ricardio & 3 & 0 \\
+          Danil Kvyat & 26 & 0 \\
+          Max Verstappen* & 3/1 & 0\\
+          Pierre Gasly & 10 & 0 \\
+          Alexander Albon & 23 & 0 \\
+          Yuki Tsunoda & 22 & 0 \\
+          Isack Hadjar* & 6 & 0\\
+        \bottomrule
+    \end{tabular}
+\end{table}
+
+\section{Conlcusion}
+Thus we have successfully created a latex document with Image insertion, Tables, Figures, Cross-Refrencing, Label Citations.
+
+Name:Sasmeet Vishwakarma
+
+PRN:26070521351
+
+\end{document}

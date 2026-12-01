@@ -1,0 +1,309 @@
+
+\documentclass[12pt,a4paper]{article}
+
+% Packages
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{geometry}
+\usepackage{graphicx}
+\usepackage{setspace}
+\usepackage{hyperref}
+
+% Page formatting
+\geometry{
+    left=1in,
+    right=1in,
+    top=0.8in,
+    bottom=0.8in
+}
+
+\setstretch{1.15}
+
+% Title details
+\title{\textbf{ Practical no 10 under which Beyond the Touchscreen: Hands-Free Sign Language and Head-Pointing Interfaces for Deaf Interaction with Intelligent Assistants}}
+
+\author{Sasmeet Vishwakrma}
+\date{November 2026}
+
+\begin{document}
+
+\maketitle
+
+\section{Introduction}
+
+Technology has become an important part of everyday
+communication. Intelligent Personal Assistants (IPAs)
+such as Amazon Alexa, Apple Siri, and Google Assistant
+help people perform tasks using voice commands.
+However, these systems mainly depend on speech input,
+which creates difficulties for many Deaf and Hard-of-
+Hearing (DHH) individuals.
+
+To make these technologies more accessible, researchers
+are exploring alternative methods such as sign language
+recognition, touchscreen interaction, and head-pointing
+interfaces. These methods allow users to communicate
+with intelligent assistants without depending entirely
+on spoken language.
+
+Hands-free interaction is especially useful in situations
+where users cannot easily touch a screen, such as while
+cooking or performing other activities.
+
+According to Dunphy et al. (2026), sign language and
+hands-free technologies have significant potential to
+improve accessibility and interaction with intelligent
+personal assistants.
+
+\section{Hands-Free Interaction Technologies}
+
+Several technologies are being developed to improve
+communication between Deaf users and intelligent
+assistants. Some important approaches are discussed
+below.
+
+\subsection{Sign Language Recognition}
+
+Sign language recognition uses artificial intelligence
+and computer vision to understand hand movements,
+gestures, facial expressions, and body movements.
+
+A camera captures the user's signs, and machine
+learning models analyse the movements to identify
+their meaning. The recognised signs can then be
+converted into text or commands for an intelligent
+assistant.
+
+This technology can help Deaf individuals control
+smart devices and communicate more naturally.
+
+\subsection{Head-Pointing Interfaces}
+
+Head-pointing is a hands-free interaction method that
+allows users to control a computer or digital interface
+using head movements.
+
+A camera tracks the movement and direction of the
+user's head. The user can move a pointer by turning
+their head and select an option using a specific facial
+gesture or selection method.
+
+This method can be useful for individuals who cannot
+easily use their hands or touch a screen.
+
+\subsection{Intelligent Personal Assistants}
+
+Intelligent personal assistants use artificial intelligence
+to understand user instructions and perform different
+tasks.
+
+By integrating Large Language Models (LLMs), these
+assistants can provide more natural and context-aware
+responses. Users can receive information, control smart
+home devices, and complete everyday activities.
+
+For Deaf users, these systems can be improved through
+visual interfaces, captions, sign language input, and
+hands-free controls.
+
+\subsection{Large Language Models in Accessibility}
+
+Large Language Models can improve communication
+between users and intelligent assistants by understanding
+context and generating useful suggestions.
+
+For example, an assistant can display a list of possible
+actions based on a user's previous interaction. The
+user can select an appropriate option using a touchscreen
+or a hands-free pointing method.
+
+This approach can make digital interaction simpler
+and more flexible.
+
+\section{Benefits of Hands-Free Interfaces}
+
+Hands-free sign language and head-pointing interfaces
+provide several important advantages.
+
+\begin{itemize}
+    \item \textbf{Improved Accessibility:}
+    These technologies provide alternative ways for
+    Deaf individuals to interact with digital devices.
+
+    \item \textbf{Natural Communication:}
+    Sign language recognition can allow users to
+    communicate through their preferred language.
+
+    \item \textbf{Hands-Free Operation:}
+    Users can interact with intelligent assistants
+    without physically touching a screen.
+
+    \item \textbf{Greater Independence:}
+    Accessible assistants can help users control
+    smart devices and complete everyday activities.
+
+    \item \textbf{Inclusive Technology:}
+    These systems encourage the development of
+    technology that considers different abilities
+    and communication needs.
+\end{itemize}
+
+\section{Challenges and Limitations}
+
+Although these technologies offer many advantages,
+they also face certain challenges and limitations.
+
+\begin{itemize}
+    \item \textbf{Recognition Accuracy:}
+    Sign language recognition systems may struggle
+    to understand different signing styles, facial
+    expressions, and continuous gestures.
+
+    \item \textbf{Language Differences:}
+    Different countries and communities use different
+    sign languages. A system designed for one sign
+    language may not understand another.
+
+    \item \textbf{Head Movement Difficulties:}
+    Head-pointing may cause discomfort or fatigue
+    when users need to move their head repeatedly.
+
+    \item \textbf{Technical Limitations:}
+    Cameras, lighting conditions, processing speed,
+    and internet connectivity can affect system
+    performance.
+
+    \item \textbf{Privacy Concerns:}
+    Camera-based systems may collect sensitive visual
+    information, creating privacy and security risks.
+
+    \item \textbf{Limited Availability:}
+    Reliable sign language recognition is still
+    developing and is not yet widely available in
+    commercial intelligent assistants.
+\end{itemize}
+
+\section{Research Findings and Future Possibilities}
+
+A study conducted by Dunphy et al. (2026) examined
+three interaction methods for Deaf and Hard-of-Hearing
+participants: American Sign Language (ASL), LLM-assisted
+touch interaction, and hands-free head-pointing.
+
+The study involved 23 participants and compared the
+usability of these three methods.
+
+The results showed that ASL received an average
+System Usability Scale (SUS) score of 79.8, while
+LLM-assisted touch received 73.2 and head-pointing
+received 55.4.
+
+The findings indicated that participants preferred
+sign language interaction. Head-pointing received
+lower usability ratings, although it may still provide
+an alternative for some individuals with additional
+accessibility needs.
+
+In the future, improvements in artificial intelligence,
+computer vision, eye tracking, and sign language
+recognition may make intelligent assistants more
+accessible and effective.
+
+\section{Responsible and Inclusive Design}
+
+Developers should consider the needs and preferences
+of Deaf users while designing intelligent assistants.
+
+The following practices can improve accessibility:
+
+\begin{enumerate}
+    \item \textbf{User Participation:}
+    Involve Deaf individuals in the design and testing
+    of accessibility technologies.
+
+    \item \textbf{Accurate Recognition:}
+    Improve sign language recognition by using
+    diverse and representative datasets.
+
+    \item \textbf{Multiple Interaction Options:}
+    Provide sign language, text, touchscreen, and
+    hands-free interaction methods.
+
+    \item \textbf{Privacy Protection:}
+    Protect camera recordings and personal information
+    through appropriate security measures.
+
+    \item \textbf{Comfortable Interfaces:}
+    Design head-pointing and other hands-free
+    interfaces to reduce physical discomfort.
+
+\end{enumerate}
+
+Inclusive design should focus on providing users
+with choices rather than forcing everyone to use
+the same interaction method.
+
+\section{Conclusion}
+
+Hands-free sign language and head-pointing interfaces
+represent important developments in accessible
+technology. They provide alternative ways for Deaf
+and Hard-of-Hearing individuals to interact with
+intelligent personal assistants.
+
+Sign language recognition offers the possibility of
+more natural communication, while head-pointing
+provides another method of controlling digital devices
+without using hands.
+
+However, challenges such as recognition accuracy,
+language differences, physical discomfort, and privacy
+must be addressed before these technologies become
+widely available.
+
+In conclusion, the future of intelligent assistants
+should focus on inclusive communication and
+user-friendly interaction. By combining artificial
+intelligence, sign language recognition, and accessible
+interface designs, technology can become more
+independent, effective, and accessible for everyone.
+
+\section{References}
+
+\begin{enumerate}
+
+    \item Dunphy, N., Gezae, G., DeVries, P., Li, M.,
+    Pidathala, P., Glasser, A., Kushalnagar, R.,
+    and Vogler, C. (2026).
+    \textit{Beyond the Touchscreen: Hands-Free Sign
+    Language and Head-Pointing Interfaces for Deaf
+    Interaction with Intelligent Assistants}.
+    Computers Helping People with Special Needs
+    (ICCHP 2026), Lecture Notes in Computer Science,
+    Springer, pp. 28--38.
+    \href{https://doi.org/10.1007/978-3-032-31285-3_4}
+    {https://doi.org/10.1007/978-3-032-31285-3\_4}
+
+    \item Bragg, D., et al. (2019).
+    \textit{Sign Language Recognition, Generation,
+    and Translation: An Interdisciplinary Perspective}.
+    Proceedings of the 21st International ACM SIGACCESS
+    Conference on Computers and Accessibility,
+    pp. 16--31.
+
+    \item World Wide Web Consortium (W3C).
+    \textit{Natural Language Interface Accessibility
+    User Requirements}.
+    Available at:
+    \href{https://www.w3.org/TR/naur/}
+    {https://www.w3.org/TR/naur/}
+
+    \item A Survey on Sign Language Literature (2023).
+    \textit{Machine Learning with Applications},
+    Volume 14, Article 100504.
+    \href{https://doi.org/10.1016/j.mlwa.2023.100504}
+    {https://doi.org/10.1016/j.mlwa.2023.100504}
+
+\end{enumerate}
+
+\end{document}

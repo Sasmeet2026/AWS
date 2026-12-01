@@ -1,0 +1,163 @@
+       
+\documentclass[sn-mathphys-num]{sn-jnl}
+
+\usepackage{graphicx}
+\usepackage{multirow}
+\usepackage{amsmath,amssymb,amsfonts}
+\usepackage{amsthm}
+\usepackage{mathrsfs}
+\usepackage[title]{appendix}
+\usepackage{xcolor}
+\usepackage{textcomp}
+\usepackage{manyfoot}
+\usepackage{booktabs}
+\usepackage{algorithm}
+\usepackage{algorithmicx}
+\usepackage{algpseudocode}
+\usepackage{listings}
+
+\theoremstyle{thmstyleone}
+\newtheorem{theorem}{Theorem} 
+\newtheorem{proposition}[theorem]{Proposition} 
+
+
+\theoremstyle{thmstyletwo}
+\newtheorem{example}{Example}
+\newtheorem{remark}{Remark}
+
+\theoremstyle{thmstylethree}
+\newtheorem{definition}{Definition}
+
+\raggedbottom
+\usepackage{float}
+
+
+\begin{document}
+
+\title[Article Title]{Beyond the Touchscreen: Hands-Free Sign Language and Head-Pointing Interfaces for Deaf Interaction with Intelligent Assistants}
+
+\author*[1,2]{\fnm{Sasmeet} \sur{Vishwakarma}}\email{sasmeet@gmail.com}
+
+\author[2,3]{\fnm{Tanmay} \sur{rajgure}}\email{iiauthor@gmail.com}
+\equalcont{These authors contributed equally to this work.}
+
+\author[1,2]{\fnm{Ayush} \sur{Deshmukh}}\email{iiiauthor@gmail.com}
+\equalcont{These authors contributed equally to this work.}
+
+\affil*[1]{\orgdiv{CSE}, \orgname{SIT}, \orgaddress{\street{Pipla}, \city{Nagpur}, \postcode{100190}, \state{Maharashtra}, \country{India}}}
+
+\affil[2]{\orgdiv{IOT}, \orgname{SIT}, \orgaddress{\street{Street}, \city{Nagpur}, \postcode{10587}, \state{State}, \country{India}}}
+
+\affil[3]{\orgdiv{Humanities}, \orgname{Symbiosis University}, \orgaddress{\street{Street}, \city{Nagpur}, \postcode{610101}, \state{State}, \country{India}}}
+
+
+\abstract{Intelligent Personal Assistants (IPAs) are currently limited to mostly voice input by users, which often does not work for Deaf and Hard of Hearing (DHH) users’ accessibility. Touch interfaces are an accessible alternative in principle, and these recently have been combined with large language models (LLMs) for usability enhancements. However, these are not hands-free, and it is not always feasible to walk up to a device and interact with its touchscreen, such as in the kitchen with dirty hands. This paper situates an LLM-powered touch interface against hands-free options. We present a study with 23 DHH participants who tested three potential input methods for interacting with IPAs: American Sign Language (ASL) in a Wizard-of-Oz setting, LLM-assisted touch through a touchscreen, and LLM-assisted touch through hands-free head pointing. ASL and LLM-assisted touch had comparable usability scores, while headpointing scored much worse. Despite comparable usability between ASL and touch, participants were much more enthusiastic about ASL input. This suggests ASL recognition should be the ultimate goal, but because such technology is not yet commercially viable, further research is needed for identifying practical hands-free alternatives to voice interaction with IPAs.}
+
+
+\maketitle
+
+\section{Introduction}\label{sec1}
+
+The Deaf and hard of hearing (DHH) community has expressed interest in interacting with intelligent personal assistants (IPAs) such as Amazon Alexa, Apple Siri, and Google Assistant . However, such devices tend to require speech input from users which makes them difficult for many DHH individuals to access, due to the unpredictable behavior of automatic speech recognition (ASR) for their voices, often accompanied by high error rates .
+
+There has been past work on DHH access to such devices via both touch-based interfaces [22] and sign language interfaces [18]. However, in practical terms, the only currently commercially viable non-voice option for accessing IPAs is via touch interfaces. Sign language recognition technology, despite recent advances, is not yet mature enough. There further has been mainstream interest in using artificial intelligence (AI) and large language models (LLMs) to improve IPA interaction . An obvious extension of this type of work is using LLMs to improve touch interfaces as a near-term option. This option was recently explored by DeVries et al. , which leveraged the situational context and ongoing interaction with each participant. This work also compared LLM-based touch with deaf-accented speech interaction with IPAs. However, there are two gaps in our current knowledge. First, such touch options are not hands-free, which matters when using their hands as one does in a kitchen. Second, while speech options have been covered, there has not yet been a direct comparison of LLM-based touch to prospective sign language interfaces. One particularly important question is whether currently practical LLM-assisted options are viable interim and long-term options for accessible IPAs, or whether sign language support is non-negotiable.
+
+In this paper, we address both gaps via extending LLM-based touch (LLM Touch) to a hands-free option and comparing it with hypothetical hands-free sign language interaction, with LLM Touch serving as a baseline from prior work.
+\section{Related Work}
+Past studies have underscored the need for IPAs with improved accessibility [7, 13, 19]. The most relevant related research contributions so far include the validation of sign language as a desirable input method, the demonstration of LLMs’ potential to enhance IPA interactions, and the exploration of gaze-tracking as a hands-free alternative.
+
+\subsection{Sign Language Input}
+Sign language-based options have been a popular topic in related research, because in principle they should be able to address the needs of many DHH users for interacting with IPAs. In the absence of mature automated sign language recognition technology, researchers have turned to Wizard-of-Oz experimental designs to envision a sign language-based user experience.
+
+The most closely related work to the ASL interaction part of this study is described in two papers, which examine ASL and touch-based input methods for DHH users interacting with IPAs. They found that DHH users express a preference for sign language-based input compared to methods that leverage smart home apps or interact with the (non-AI-assisted) touch screen of an IPA device. This preference is especially pronounced when users have to get their hands dirty, such as in kitchen settings. Tran et al.  further identified the most essential signs for IPA system understanding, discussed linguistic phenomena that need to be addressed for ASL recognition, and suggested that wake methods be culturally appropriate. Additionally, they found that participants expressed a strong preference for ASL input, with 85 percent expressing high interest in an ASL-recognizing IPA.
+
+The low usability ratings of smart home apps prompted the same group of authors to conduct follow-up research into a better touch-based input method powered by LLMs, which compared LLM-assisted touch to that of deaf-accented voice interaction with IPAs. Our study in this paper uses the same type of touch interface. Several other studies have investigated the use of LLM-powered IPAs for speech input . Although recent work found that built-in IPA ASR on deaf-accented speech performed better than expected , ASR overall continues to struggle with Deaf-accented speech—with one study showing 18 percentage error rates with hearing speech and about 78 percent for that of Deaf speech .
+
+\subsection{LLM Potential}
+Several studies have investigated the use of LLM-powered IPAs for speech input. Following this work, integrating Large Language models (LLM) with IPAs has the potential to enhance accessibility and usability within interactions with DHH users. Current IPAs have the ability to execute pre-set spoken commands, yet lack a broader contextual understanding of their interactions with their users. In the areas where IPAs fall short, LLMs excel, but this area has not yet been investigated specifically for DHH IPA accessibility, with the exception of our own prior work.
+
+The power of LLM integration extends to other research areas as well. One paper proposes a framework for using LLMs to create more dynamic user interfaces (UI) [21]. By identifying user need and predicting their actions, their model acts as a dynamic intermediary between the user and the UI. In their approach, users interact with software by voicing their needs in natural language instead of using conventional buttons and menus. This framework demonstrates the potential to revolutionize the way people interact with software by integrating LLMs into the user interface. Another article incorporates LLMs to improve recommendation systems [24]. Their framework, ToolRec, guides the recommendation process more precisely by employing LLMs to act as surrogate users. ToolRec proved to be more effective and accurate than conventional techniques, showing promise for LLM’s role in creating more personalized recommendation systems.
+
+Gaze-Tracking Potential. By integrating body pose, gaze, and motion cues, we can detect user intentions for interacting with vision-based interfaces. This technology, such as eye-tracking, facial recognition, and head-pointing, lends itself to hands-free interaction methods that are more personalized to each user. Improving gaze-tracking technology by enhancing its speed and effectiveness makes it more adaptable as well as user-friendly.
+
+\section{Methods}
+The study used a counterbalanced within-subjects repeated measures design to compare the usability of hypothetical ASL input via a Wizard-of-Oz design with that of LLM-assisted touch interfaces, and a variation of LLM-assisted touch via hands-free headpointing. We recruited 23 participants who were all 18 years of age or older, primarily communicated in ASL, and self-identified as DHH.
+\subsection{Materials}
+The participants interacted with an Amazon Echo Show device across the three conditions using the three different input methods, completing usability questionnaires after each condition. The key quantitative metrics used were psychometrically validated ASL versions of the System Usability Scale (SUS) and Net Promoter Score (NPS), alongside post-experiment survey questions about participant preferences. The SUS measures overall usability along ten dimensions, while NPS provides information about how enthusiastic participants are about a system, and how likely they are to recommend it to others. As mentioned earlier, we utilized a Wizard-of-Oz setup for the ASL condition.
+
+
+For implementing the LLM Touch and headpointing options, we used an earlier version of the of the code by DeVries et al. . A web-based interface running on a tablet uses past context to ask ChatGPT for appropriate action verbs, which are then interactively refined through the user selecting options in a 3x3 grid of buttons, for a maximum of four steps. The final command is issued to the IPA via text-to-speech. Headpointing is a built-in motor accessibility feature on MacOS, which can be used in place of clicking a mouse or touching the screen to select actions. For this option, we presented the LLM Touch interface to our participants on a MacBook Air laptop, rather than the tablet.
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\linewidth]{Screenshot 2026-09-30 200732.png}
+    \label{fig:placeholder}
+\end{figure}
+The study was set up in a simulated smart home environment with an Amazon Echo Show device with captioned responses turned on, as well as two Philips Hue smart lights that could be controlled via Alexa. To support the ASL Wizard-of-Oz condition, a webcam was connected to another MacBook Air to provide a remote video feed to the sign language interpreter, with a Bluetooth speaker transmitting the interpreter’s spoken English commands to Alexa, emulating the setup described in prior published work.
+\subsection{Procedures}
+All procedures received appropriate IRB approvals, and participants were compensated 40 dollars for their time. The study was run in-person with participants visiting the lab one time, where they were guided by a deaf, fluent-signing experimenter throughout the session. An additional member of the research team stood by to provide technical support as needed, while the interpreter supporting the ASL condition remained hidden behind the scenes in a separate room. All participants first underwent the usability evaluation of ASL, LLM Touch and head-pointing.
+
+While this study initially was conceptualized as a quantitative usability evaluation, we realized that we needed further insights into why participants assigned specific ratings, given that usability between ASL and touch was close (see also Sect. 5); additionally, we needed to understand what they thought about hands-free options in light of headpointing’s poor performance (cf. Sect. 4.1). For this reason, 10 out of 23 participants completed a semi-structured interview on the three input methods with their usability experiences still fresh in their minds. The questions asked about (1) What works well with the interfaces and what doesn’t?; (2) What are the main things we should improve in the touch interface?; (3) If ASL to Alexa is not available, how important is hands-free interaction, and what are the preferred ways to do this?; (4) What else would the participant like to tell us about interacting with Alexa?
+
+\section{Results}\label{sec2}
+\subsection{Quantitative Results}
+
+The results for SUS and NPS are shown in Fig. 2. SUS results for ASL showed excellent usability with a mean SUS score of 79.8 (SD 16.0, SE 3.330). The touch modality received a similar score of 73.2 (SD 16.6, SE 3.451). Head-pointing recorded a much lower average with a SUS of 55.4 (SD 21.2, SE 4.431). The between-groups ANOVA on the SUS scores was statistically significant with F(2, 66) = 11.1496 and p < 0.001. Post-hoc paired t-testing with Bonferroni’s correction demonstrated statistically significant differences between ASL and Head-Pointing and between Touch and Head-Pointing, but not between ASL and Touch.
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\linewidth]{Screenshot 2026-09-30 195226.png}
+    \label{fig:placeholder}
+\end{figure}
+
+The NPS shows large differences across the three conditions. This defies predictions, because NPS and SUS are typically correlated [16]. Based on the observed SUS scores, we would expect to see an NPS of 28 for ASL, 2 for touch, and -45 for head-pointing. However, ASL received an NPS of 78.2, touch received 17.4, and head-pointing received -34.8, meaning that NPS for both LLM Touch and especially ASL were higher than expected.
+
+The post-experiment questionnaires showed that 78.3 percent of participants found ASL to be the easiest input method and the remaining 21.7 percentage felt that LLM Touch was easiest. Participants were also asked their opinions on LLM Touch and head-pointing as independent alternatives to ASL. Touch received an average score of 3.87 out of 5 and head-pointing received an average of 2.43 out of 5. A paired T-Test confirmed the significance of this difference with p < 0.001. It is clear that there is a preference for touch over head-pointing as an alternative to ASL, and that head-pointing is currently not a suitable hands-free alternative to signing.
+
+When prompted to select their favorite input method, all respondents chose ASL. Participants were also asked about their interest in using a potential IPA with sign language recognition, to which 73.9 percent of respondents reported “extremely interested,” 17.4 percent reported “very interested,” and the remaining 8.7 percent reported “moderately interested.”
+
+\subsection{Qualitative Results}
+The thematic analysis on the semi-structured interview answers reinforced the quantitative finding that participants overwhelmingly liked ASL input. Some participants framed using ASL with an IPA as an issue of equity; for example “my partner is hearing, and so she can speak and get information and I can’t speak, so I have to use methods like touch and I can see that she’ll speak and I have to rely on touch. I feel like I can’t and there is no equity there” (P33). Also, most participants were positive about the LLM-assisted touch interface, but expressed concerns about the latency induced by the time it took to fetch options from ChatGPT. Participants were very negative about head-pointing and felt it did not function well for them; for example “I had to move my face, my head, my neck, my eyes” (P36). But they could see how it may be useful for those who are DeafDisabled where interaction options are even more limited.
+
+Many participants recognized the importance of having hands-free options, but zeroed on ASL as the preferred option. “Yeah. I think it’s important to have a hands-free option. I use my hands for communication, so ASL capturing is okay for short communication, things like turning on the lights” (P36). Another participant suggested a spatial interface: “Maybe like controlling the mouse remotely in a way. Sort of where you are touching the air in front of you, but it’s moving a mouse on the actual screen of the device” (P44).
+
+
+\section{Discussion and Conclusion}\label{sec3}
+
+Addressing RQ1, our findings indicate that the usability of LLM-assisted touch is close to that of hypothetical ASL input. This mirrors the findings in related work on LLM-assisted touch vs speech options [5]. However, there was unambiguous enthusiasm for IPAs with sign language recognition, as reflected in the NPS scores. This finding mirrors the higher enthusiasm for speech as a natural language option in the same prior work, as well as higher enthusiasm for ASL in other past work.
+
+The enthusiasm is further reflected in the post-experiment questionnaires, where ASL was every participant’s favorite input method. This finding differs from the one that compared speech to LLM-assisted touch; in that work, nearly half of the users indicated a preference for touch [5]. It is possible that this difference arises from the unique role that ASL plays as the natural language of the US DHH community. The semi-structured interviews underscored this perspective further: providing ASL is not just what DHH people want, but also a matter of equity as per our participant responses. In addition, just like in related work, LLM latencies have been highlighted as a major usability problem; however, this problem could be solved through smart implementation strategies, such as prefetching responses.
+
+Addressing RQ2, head-pointing was frustrating for most participants, suggesting a need for major improvements in usability. However, headpointing also was perceived as an important accessibility option for DeafDisabled people. It is notable that participants volunteered this consideration without being prompted, displaying heightened community awareness and a need for DHH-centric research to include intersectional disabilities and identities. There further is a need for investigating alternative hands-free options. As reported in the results, one participant suggested a mouse-alike interface in 3D space driven by gestures, which may be a promising avenue for future work and more immediately achievable than robust sign language recognition. Eye gaze also deserves another look, based on past work .
+
+Overall, with respect to both RQ1 and RQ2, our findings as of now, reinforce that there is no substitute for offering natural language-based options across the board, no matter whether ASL or ASR on deaf-accented speech, for hands-free IPA interaction. However, for as long as ASL input to IPAs remains out of reach for commercial systems, it still is necessary to continue to explore hands-free alternatives, and LLM-assisted options remain a promising basis for augmenting potential spatial or eye gaze-based interfaces.
+
+
+
+
+
+
+
+
+
+
+\bibliography{sn-bibliography}
+
+\begin{enumerate}
+\item Ballati, F., Corno, F., De Russis, L.: Hey siri, do you understand me?”: Virtual assistants and dysarthria. In: Intelligent Environments 2018, pp. 557–566. IOS Press (2018).
+\\
+
+\item Berke, L., Huenerfauth, M., Patel, K.: Design and psychometric evaluation of American sign language translations of usability questionnaires. ACM Trans. Accessible Comput. (TACCESS) 12(2), 1–43 (2019)
+\\
+
+\item Bragg, D., et al.: Sign language recognition, generation, and translation: An interdisciplinary perspective. In: Proceedings of the 21st International ACM SIGACCESS Conference on Computers and Accessibility, pp. 16–31 (2019)
+\\
+\item Desai, A., De Meulder, M., Hochgesang, J.A., Kocab, A., Lu, A.X.: Systemic biases in sign language ai research: a deaf-led call to reevaluate research agendas. In: Proceedings of the LREC-COLING 2024 11th Workshop on the Representation and Processing of Sign Languages: Evaluation of Sign Language Resources, pp. 54–65 (2024)
+\\
+\item DeVries, P.S., et al.: Deaf and hard of hearing access to intelligent personal assistants: comparison of voice-based options with an llm-powered touch interface. In: Proceedings of the 2026 CHI Conference on Human Factors in Computing Systems. CHI 2026. Association for Computing Machinery, New York (2026).
+\\
+\item  Devries, P.S., et al.: Sign language-based versus touch-based input for deaf users with interactive personal assistants in simulated kitchen environments. In: Extended Abstracts of the CHI Conference on Human Factors in Computing Systems, pp. 1–9 (2024)
+\\ 
+\item Docío-Fernández, L., et al.: Lseuvigo: A multi-source database for spanish sign language recognition. In: Proceedings of the LREC2020 9th Workshop on the Representation and Processing of Sign Languages: Sign Language Resources in the Service of the Language Community, Technological Challenges and Application Perspectives, pp. 45–52 (2020)
+
+\end{enumerate}
+
+\end{document}
